@@ -1,0 +1,13 @@
+/frontend/node_modules/
+/frontend/dist/
+/bin/
+/.wails/
+/dist/
+/tools/*.exe
+/output/
+/logs/
+/.qa/
+/.build-tools/
+/*.syso
+/config.json
+*.tmp

@@ -1,0 +1,6 @@
+const {chromium}=require('../.qa/browser/node_modules/playwright');
+const path=require('node:path');const fs=require('node:fs');
+(async()=>{const b=await chromium.connectOverCDP('http://127.0.0.1:9345');const p=b.contexts()[0].pages()[0];
+ const call=(method,...args)=>p.evaluate(async({method,args})=>{let r=await fetch('/wails/runtime',{method:'POST',headers:{'Content-Type':'application/json','x-wails-client-id':window._wails.clientId},body:JSON.stringify({object:0,method:0,args:{methodName:'ndtool/backend/app.AppService.'+method,args,'call-id':crypto.randomUUID()}})});if(!r.ok)throw Error(await r.text());return r.json()},{method,args});
+ await call('ClearTask');await call('AddFiles',[path.resolve('.qa/fixtures/cancel/长音频.ncm')]);await p.reload();await p.getByRole('button',{name:'开始转换',exact:true}).click();await p.getByText('MP3 转码',{exact:true}).first().waitFor({timeout:20000});await p.screenshot({path:'.qa/ui-before-close.png'});await p.getByRole('button',{name:'关闭应用',exact:true}).click();await b.close();fs.writeFileSync('.qa/close-check.json',JSON.stringify({closedDuring:'MP3 转码',date:new Date().toISOString()}));console.log('已在真实 MP3 转码阶段关闭应用');
+})().catch(e=>{console.error(e);process.exit(1)});

@@ -1,0 +1,9 @@
+{
+  "outputDir": "./output",
+  "workerCount": 2,
+  "mp3Bitrate": "320k",
+  "scanSubdirectories": true,
+  "preserveDirectoryStructure": true,
+  "networkAccess": false,
+  "overwriteExisting": false
+}

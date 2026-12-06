@@ -1,0 +1,65 @@
+?   	ndtool	[no test files]
+=== RUN   TestScanAppendAndCancellation
+--- PASS: TestScanAppendAndCancellation (0.04s)
+=== RUN   TestMissingToolsPreventStart
+--- PASS: TestMissingToolsPreventStart (0.01s)
+PASS
+ok  	ndtool/backend/app	8.892s
+?   	ndtool/backend/audio	[no test files]
+=== RUN   TestConfigRecoveryAndPortablePaths
+--- PASS: TestConfigRecoveryAndPortablePaths (0.05s)
+=== RUN   TestFallbackInUnwritableLocation
+--- PASS: TestFallbackInUnwritableLocation (0.01s)
+PASS
+ok  	ndtool/backend/config	0.520s
+=== RUN   TestScanRecursionDedupBoundary
+--- PASS: TestScanRecursionDedupBoundary (0.01s)
+=== RUN   TestTempCleanupConfinement
+--- PASS: TestTempCleanupConfinement (0.01s)
+PASS
+ok  	ndtool/backend/file	9.947s
+?   	ndtool/backend/logger	[no test files]
+?   	ndtool/backend/model	[no test files]
+=== RUN   TestMalformedInputNeverPanics
+--- PASS: TestMalformedInputNeverPanics (0.29s)
+=== RUN   TestAESRejectsTruncationAndPadding
+--- PASS: TestAESRejectsTruncationAndPadding (0.00s)
+=== RUN   TestRealAudioEndToEnd
+=== RUN   TestRealAudioEndToEnd/mp3_copy
+=== RUN   TestRealAudioEndToEnd/flac_transcode
+=== RUN   TestRealAudioEndToEnd/mp3_cover
+=== RUN   TestRealAudioEndToEnd/flac_cover
+=== RUN   TestRealAudioEndToEnd/missing_metadata_3x_layout
+=== RUN   TestRealAudioEndToEnd/broken_metadata_fallback
+=== RUN   TestRealAudioEndToEnd/broken_cover_fallback
+=== RUN   TestRealAudioEndToEnd/corrupt_and_unsupported
+=== RUN   TestRealAudioEndToEnd/100_files_four_workers_collision_and_isolation
+=== RUN   TestRealAudioEndToEnd/real_ffmpeg_cancellation
+=== RUN   TestRealAudioEndToEnd/decode_cancellation
+=== RUN   TestRealAudioEndToEnd/concurrent_no_replace_commit
+--- PASS: TestRealAudioEndToEnd (31.13s)
+    --- PASS: TestRealAudioEndToEnd/mp3_copy (0.58s)
+    --- PASS: TestRealAudioEndToEnd/flac_transcode (0.55s)
+    --- PASS: TestRealAudioEndToEnd/mp3_cover (0.58s)
+    --- PASS: TestRealAudioEndToEnd/flac_cover (0.55s)
+    --- PASS: TestRealAudioEndToEnd/missing_metadata_3x_layout (0.60s)
+    --- PASS: TestRealAudioEndToEnd/broken_metadata_fallback (0.55s)
+    --- PASS: TestRealAudioEndToEnd/broken_cover_fallback (0.56s)
+    --- PASS: TestRealAudioEndToEnd/corrupt_and_unsupported (0.03s)
+    --- PASS: TestRealAudioEndToEnd/100_files_four_workers_collision_and_isolation (25.37s)
+    --- PASS: TestRealAudioEndToEnd/real_ffmpeg_cancellation (0.85s)
+    --- PASS: TestRealAudioEndToEnd/decode_cancellation (0.00s)
+    --- PASS: TestRealAudioEndToEnd/concurrent_no_replace_commit (0.12s)
+PASS
+ok  	ndtool/backend/ncm	40.240s
+?   	ndtool/backend/platform	[no test files]
+=== RUN   TestWorkerIsolationAndRerun
+--- PASS: TestWorkerIsolationAndRerun (0.10s)
+=== RUN   TestCancellationCountsAndNoLaterStarts
+--- PASS: TestCancellationCountsAndNoLaterStarts (0.00s)
+=== RUN   TestConcurrentSnapshots
+--- PASS: TestConcurrentSnapshots (0.08s)
+PASS
+ok  	ndtool/backend/task	10.117s
+?   	ndtool/cmd/fixtures	[no test files]
+?   	ndtool/internal/testsupport	[no test files]

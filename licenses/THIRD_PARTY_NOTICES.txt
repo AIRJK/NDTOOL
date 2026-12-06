@@ -1,0 +1,37 @@
+NDTOOL 1.0.0 — 第三方组件说明
+
+1. NCM 解密
+   taurusxin/ncmdump-go v1.7.5，MIT License。
+   官方源码：https://git.taurusxin.com/taurusxin/ncmdump-go
+   基线提交：a62f5156f0cc2f87661bf9e06f6ca54a004f6276
+   许可证：ncmdump-go-MIT.txt。
+   本地修改记录：源码包 third_party/ncmdump-go/LOCAL_CHANGES.md。
+   保留官方密钥调度及音频 XOR 算法，仅改进接口、资源管理与异常处理。
+
+2. FFmpeg / FFprobe
+   本包携带 Gyan.dev 的 8.1.1-full_build-www.gyan.dev Windows x64 静态构建。
+   两个文件来自同一原始构建，未修改。作为独立子进程调用。
+   原构建启用 --enable-gpl --enable-version3；此构建适用 GPL v3，不能当作纯 LGPL 构建发布。
+   完整许可证：FFmpeg-LICENSE.txt。
+   原构建说明、配置及依赖清单：FFmpeg-BUILD.txt。
+   二进制 SHA-256：FFmpeg-SHA256.json。
+   发布方：https://www.gyan.dev/ffmpeg/builds/
+   发布方镜像：https://github.com/GyanD/codexffmpeg
+   FFmpeg 对应源码提交：https://github.com/FFmpeg/FFmpeg/commit/239f2c733d
+   官方许可证说明：https://ffmpeg.org/legal.html
+   LAME 源码：https://sourceforge.net/projects/lame/files/lame/
+
+   本地交付保留许可证、版本、原构建配置与源码获取信息。此包没有声称包含 FFmpeg
+   所有静态外部库的完整对应源码或作出未经授权的书面源码提供承诺。若向公众分发，
+   发布者须为实际二进制补齐 GPL 所要求的完整对应源码及构建材料获取方式；
+   只有源码主页链接并不等于完整对应源码。也可换用已准备完整合规材料的构建，
+   但必须重新验证编码器、封面、取消和最终 MP3 编码。
+
+3. 应用框架与其他运行依赖
+   Wails v3.1.0、@wailsio/runtime 3.1.0、Vue 3.5.47 及 Go 音频标签依赖。
+   固定版本清单在 DEPENDENCIES.json；对应许可证保存在 dependencies 目录。
+   前端构建依赖固定在 frontend/package-lock.json，Go 依赖固定在 go.mod / go.sum。
+   Microsoft Edge WebView2 使用系统已安装运行时，本包不再分发该运行时。
+
+4. 图标
+   使用本项目提供的 NDTOOL.png。未替换、重新设计或将其声明为其他开源项目资产。

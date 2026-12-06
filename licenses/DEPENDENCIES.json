@@ -1,0 +1,196 @@
+[
+  {
+    "module": "git.taurusxin.com/taurusxin/ncmdump-go",
+    "version": "v1.7.5",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/TwiN/go-color",
+    "version": "v1.4.1",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/bogem/id3v2/v2",
+    "version": "v2.1.4",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/coder/websocket",
+    "version": "v1.8.14",
+    "licenses": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "module": "github.com/davecgh/go-spew",
+    "version": "v1.1.1",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/ebitengine/purego",
+    "version": "v0.11.1",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/go-flac/flacpicture",
+    "version": "v0.3.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/go-flac/flacvorbis",
+    "version": "v0.2.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/go-flac/go-flac",
+    "version": "v1.0.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/go-ole/go-ole",
+    "version": "v1.3.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/godbus/dbus/v5",
+    "version": "v5.2.2",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/pmezard/go-difflib",
+    "version": "v1.0.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/stretchr/testify",
+    "version": "v1.11.1",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/tidwall/gjson",
+    "version": "v1.17.3",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/tidwall/match",
+    "version": "v1.1.1",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/tidwall/pretty",
+    "version": "v1.2.1",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "github.com/wailsapp/wails/v3",
+    "version": "v3.1.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/sys",
+    "version": "v0.48.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/term",
+    "version": "v0.46.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "golang.org/x/text",
+    "version": "v0.42.0",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "gopkg.in/yaml.v3",
+    "version": "v3.0.1",
+    "licenses": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  {
+    "module": "vue",
+    "version": "3.5.47",
+    "license": "MIT",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "@vue/shared",
+    "version": "3.5.47",
+    "license": "MIT",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "@vue/reactivity",
+    "version": "3.5.47",
+    "license": "MIT",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "@vue/runtime-core",
+    "version": "3.5.47",
+    "license": "MIT",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "@vue/runtime-dom",
+    "version": "3.5.47",
+    "license": "MIT",
+    "licenses": [
+      "LICENSE"
+    ]
+  },
+  {
+    "module": "@wailsio/runtime",
+    "version": "3.1.0",
+    "license": "MIT",
+    "licenses": []
+  }
+]

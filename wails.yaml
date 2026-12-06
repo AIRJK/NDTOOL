@@ -1,0 +1,21 @@
+version: 3
+project:
+  name: NDTOOL
+  product_name: NDTOOL
+  identifier: com.ndtool.app
+  version: 1.0.0
+  icon: NDTOOL.png
+frontend:
+  directory: frontend
+  install: [npm, ci]
+  build: [npm, run, build]
+  dev: [npm, run, dev]
+  output: dist
+  bindings:
+    output: bindings
+    typescript: true
+    interfaces: false
+build:
+  tags: [production]
+windows:
+  manifest: build/windows/ndtool.manifest
