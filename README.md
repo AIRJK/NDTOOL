@@ -1,10 +1,12 @@
 # NDTOOL
 
-基于ncmdump-go（https://git.taurusxin.com/taurusxin/ncmdump-go）做了一个ncm转mp3的工具，纯自用，代码**纯ai生成**。
+基于ncmdump-go做了一个ncm转mp3的工具，纯自用，代码**纯ai生成**。
+ncmdump-go： https://git.taurusxin.com/taurusxin/ncmdump-go
 
 ## 食用方式
 
-直接release里下载对应的安装包，**需搭配ffmpeg、ffprobe才可食用**，放到根目录tools下即可，可自行下载（https://ffmpeg.org/download.html），也可在release里下载。
+直接release里下载对应的安装包，**需搭配ffmpeg、ffprobe才可食用**，放到根目录tools下即可，可自行下载，也可在release里下载。
+ffmpeg：https://ffmpeg.org/download.html
 
 ## 参考运行图
 
