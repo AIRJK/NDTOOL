@@ -1,6 +1,6 @@
 # NDTOOL
 
-基于ncmdump-go做了一个ncm转mp3的工具，纯自用，代码**纯ai生成**。
+基于ncmdump-go（https://git.taurusxin.com/taurusxin/ncmdump-go）做了一个ncm转mp3的工具，纯自用，代码**纯ai生成**。
 
 ## 食用方式
 
